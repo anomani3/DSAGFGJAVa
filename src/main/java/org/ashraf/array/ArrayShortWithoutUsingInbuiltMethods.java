@@ -11,10 +11,19 @@ public class ArrayShortWithoutUsingInbuiltMethods {
                     minIndex=j;
                 }
             }
+            //Swap array[i]  and array [minIndex]
+            int temp=array[i];
+            array[i]=array[minIndex];
+            array[minIndex]=temp;
         }
     }
-//Swap array[i]  and array [minIndex]
+
+
+
 }
+
+
+
 
 
 
